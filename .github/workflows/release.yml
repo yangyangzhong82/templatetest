@@ -34,7 +34,7 @@ jobs:
           echo "SHA256=$hash" >> $env:GITHUB_OUTPUT
 
       - name: Upload to Release
-        uses: softprops/action-gh-release@v1
+        uses: softprops/action-gh-release@v2
         with:
           files: build/packages/*.zip
           append_body: true
